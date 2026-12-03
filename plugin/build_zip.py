@@ -12,6 +12,7 @@ FILES = (
     "plugin.json",
     "mcp.json",
     "assets/dicty-icon.png",
+    "assets/dicty-icon.svg",
     "skills/dicty-stock-catalog/SKILL.md",
 )
 TAG = re.compile(
