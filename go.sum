@@ -1,5 +1,5 @@
-github.com/IBM/fp-go/v2 v2.13.6 h1:udb32AsEMetV6efAizljLJd66dMOpvcaZWrVMcRuFMg=
-github.com/IBM/fp-go/v2 v2.13.6/go.mod h1:FOIrMSfoFLsaZ3tjFoo2EX1CjdbSm0l0047RcuLHGSw=
+github.com/IBM/fp-go/v2 v2.13.11 h1:cS+fVdcqe0V6Sxnahl8CkJUyOAgRGXM45IAiotcupcE=
+github.com/IBM/fp-go/v2 v2.13.11/go.mod h1:FOIrMSfoFLsaZ3tjFoo2EX1CjdbSm0l0047RcuLHGSw=
 github.com/clipperhouse/displaywidth v0.11.0 h1:lBc6kY44VFw+TDx4I8opi/EtL9m20WSEFgwIwO+UVM8=
 github.com/clipperhouse/displaywidth v0.11.0/go.mod h1:bkrFNkf81G8HyVqmKGxsPufD3JhNl3dSqnGhOoSD/o0=
 github.com/clipperhouse/uax29/v2 v2.7.0 h1:+gs4oBZ2gPfVrKPthwbMzWZDaAFPGYK72F0NJv2v7Vk=
