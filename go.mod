@@ -9,7 +9,7 @@ require (
 	github.com/go-chi/cors v1.2.2
 	github.com/go-chi/httprate v0.16.1
 	github.com/hashicorp/golang-lru/v2 v2.0.7
-	github.com/hasura/go-graphql-client v0.16.1
+	github.com/hasura/go-graphql-client v0.16.2
 	github.com/modelcontextprotocol/go-sdk v1.8.0
 	github.com/nao1215/markdown v1.3.0
 	github.com/stretchr/testify v1.12.1
